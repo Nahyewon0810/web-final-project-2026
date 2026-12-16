@@ -1,43 +1,12 @@
-
-/* 색상 변수 */
 :root {
-    --blue-light: #BADBF6;
-    --blue-medium: #A4BDCF;
-    --blue-dark: #708FA7;
-
     --hero-bg: #DCE9F4;
     --video-bg: #DCE9F4;
     --sidebar-bg: #E7F0F8;
     --contact_btn_bg: #384959;
 }
 
-/* 다크모드 색상 변수 */
-.dark { 
+.dark {
     --hero-bg: #1C2630;
-    --hero-label: #88BDF2;
-    --text-sub: #BDDDFC;
-
-    --hero-btn-bg: #88BDF2;
-    --hero-btn-text: #1C2630;
-}
-
-* {
-    margin: 0;
-    padding: 0;
-    box-sizing: border-box;
-}
-
-ul, ol {
-    list-style: none;
-}
-
-a {
-    text-decoration: none;
-    color: inherit;
-}
-
-body {
-    font-family: 'Pretendard', sans-serif;
 }
 
 #hero {
@@ -142,7 +111,6 @@ body {
 
 .aboutUs_text h2 {
     font-size: 44px;
-    font-weight: 700px;
     color: var(--text);
 }
 
@@ -235,11 +203,17 @@ body {
     color: var(--text);
 }
 
+.card_wrapper {
+    max-width: 1200px;
+    margin: 0 auto;
+    overflow: auto;
+}
+
 .card_container {
     display: flex;
     gap: 28px;
 
-    max-width: 1200px;
+    width: max-content;
     margin: 0 auto;
 }
 
@@ -253,6 +227,10 @@ body {
     background-color: var(--bg);
     border: 1px solid var(--border);
     border-radius: 16px;
+    overflow: hidden;
+}
+
+.card_wrapper.scroll_active {
     overflow: hidden;
 }
 
@@ -396,12 +374,6 @@ body {
 .function_text p {
     font-size: 16px;
     color: var(--text-secondary);
-}
-
-.line {
-    width: 100px;
-    height: 10px;
-    background-color: var(--border);
 }
 
 #contact {
@@ -710,10 +682,10 @@ body {
     #ourSolution {
         padding: 80px 32px;
     }
-    .solution_text h2 {
+    .ourSolution_text h2 {
         font-size: 36px;
     }
-    .solution_desc {
+    .ourSolution_desc {
         font-size: 16px;
     }
 
@@ -747,10 +719,6 @@ body {
 
     .features_text h2 {
         font-size: 36px;
-    }
-
-    .features_desc {
-        font-size: 16px;
     }
 
     .card_container {
@@ -821,11 +789,8 @@ body {
     .aboutUs_text h2 {
         font-size: 28px;
     }
-    .aboutUs_text {
+    .aboutUs_text p{
         font-size: 16px;
-    }
-    .abouUs_img {
-        width: 100%;
     }
     .aboutUs_values {
         grid-template-columns: 1fr;
@@ -838,14 +803,13 @@ body {
         padding: 60px 20px;
         gap: 24px;
     }
-    .solution_text {
+    .ourSolution_text {
         gap: 16px;
     }
-    .solution_text h2 {
+    .ourSolution_text h2 {
         font-size: 28px;
     }
-    .solution_desc,
-    .solution_detail {
+    .ourSolution_desc {
         font-size: 16px;
         word-break: keep-all;
     }
@@ -908,10 +872,6 @@ body {
 
     .card_body h3 {
         font-size: 18px;
-    }
-
-    .card_body strong {
-        font-size: 16px;
     }
 
     /* How It works */
