@@ -11,6 +11,10 @@
     --text-secondary: #52687B;
     --border: #D9E2EA;
     --btn_bg: #E6F0FF;
+
+    --blue-light: #BADBF6;
+    --blue-medium: #A4BDCF;
+    --blue-dark: #708FA7;
 }
 
 .dark {
@@ -22,6 +26,7 @@
     --border: #52687B;
     --btn_bg: #384959;
 }
+
 
 ul, ol {
     list-style: none;
