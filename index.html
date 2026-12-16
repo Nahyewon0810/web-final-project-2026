@@ -18,9 +18,10 @@
                 <li><a href="#">기업소개</a></li>
                 <li><a href="#">IAM</a></li>
                 <li><a href="#">Contact</a></li>
-                <li><button class="btn" id="dark-mode">다크모드</button></li>
             </ul>
         </nav>
+        <button class="btn" id="dark_btn">다크모드</button>
+        <button id="hamburger">☰</button>
     </header>
     <main>
         <section id="hero"> <!-- 히어로 페이지 -->
@@ -87,7 +88,7 @@
                         </aside>
 
                         <!-- 메인 콘텐츠 -->
-                        <main class="dashboard_content">
+                        <div class="dashboard_content">
                             <h2>수업실연 분석 결과</h2>
                             <div class="analysis_container">
                                 <!-- 영상 재생 영역 -->
@@ -118,7 +119,7 @@
                                 <div class="line" id="line4"></div>
                             </div>
 
-                        </main>
+                        </div>
                     </div>
                 </div>
 
@@ -134,44 +135,46 @@
                 <p class="section_label">FEATURES</p>
                 <h2>더 나은 수업을 만드는 네 가지 경험</h2>
             </div>
-            
-            <div class="card_container"> <!-- 카드 4개 -->
-                <article class="card">
-                    <div class="card_img">
-                        <img src="img/feature1.jpg" alt="수업행동 분석">
-                    </div>
-                    <div class="card_body">
-                        <h3>수업행동 분석</h3>
-                        <p>수업실연 영상을 분석하여 자신의 수업행동을 데이터로 확인합니다.</p>
-                    </div>
-                </article>
-                <article class="card">
-                    <div class="card_img">
-                        <img src="img/feature2.jpg" alt="AI 맞춤형 피드백">
-                    </div>
-                    <div class="card_body">
-                        <h3>AI 맞춤형 피드백</h3>
-                        <p>수업의 강점과 개선 방향을 제안합니다.</p>
-                    </div>
-                </article>
-                <article class="card">
-                    <div class="card_img">
-                        <img src="img/feature3.jpg" alt="우수 사례 추천">
-                    </div>
-                    <div class="card_body">
-                        <h3>우수 사례 추천</h3>
-                        <p>약점을 보완할 수 있는 우수 수업 영상을 추천합니다.</p>
-                    </div>
-                </article>
-                <article class="card">
-                    <div class="card_img">
-                        <img src="img/feature4.jpg" alt="동료 매칭">
-                    </div>
-                    <div class="card_body">
-                        <h3>동료 매칭</h3>
-                        <p>동료 예비교사와 매칭되어 수업실연을 연습합니다.</p>
-                    </div>
-                </article>
+
+            <div class="card_wrapper">
+                <div class="card_container"> <!-- 카드 4개 -->
+                    <article class="card">
+                        <div class="card_img">
+                            <img src="img/feature1.jpg" alt="수업행동 분석">
+                        </div>
+                        <div class="card_body">
+                            <h3>수업행동 분석</h3>
+                            <p>수업실연 영상을 분석하여 자신의 수업행동을 데이터로 확인합니다.</p>
+                        </div>
+                    </article>
+                    <article class="card">
+                        <div class="card_img">
+                            <img src="img/feature2.jpg" alt="AI 맞춤형 피드백">
+                        </div>
+                        <div class="card_body">
+                            <h3>AI 맞춤형 피드백</h3>
+                            <p>수업의 강점과 개선 방향을 제안합니다.</p>
+                        </div>
+                    </article>
+                    <article class="card">
+                        <div class="card_img">
+                            <img src="img/feature3.jpg" alt="우수 사례 추천">
+                        </div>
+                        <div class="card_body">
+                            <h3>우수 사례 추천</h3>
+                            <p>약점을 보완할 수 있는 우수 수업 영상을 추천합니다.</p>
+                        </div>
+                    </article>
+                    <article class="card">
+                        <div class="card_img">
+                            <img src="img/feature4.jpg" alt="동료 매칭">
+                        </div>
+                        <div class="card_body">
+                            <h3>동료 매칭</h3>
+                            <p>동료 예비교사와 매칭되어 수업실연을 연습합니다.</p>
+                        </div>
+                    </article>
+                </div>
             </div>
         </section>
 
@@ -247,6 +250,11 @@
         </ul>
         <p>Copyright © 2026 we're. All rights reserved.</p>
     </footer>
+
+
+    <script src="https://cdn.jsdelivr.net/npm/gsap@3.13.0/dist/gsap.min.js"></script>
+    <script src="https://cdn.jsdelivr.net/npm/gsap@3.13.0/dist/ScrollTrigger.min.js"></script>
+    <script src="common.js"></script>
     <script src="main.js"></script>
 </body>
 </html>
