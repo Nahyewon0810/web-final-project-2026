@@ -1,5 +1,4 @@
 
-
 /* 색상 변수 */
 :root {
     --blue-light: #BADBF6;
@@ -62,6 +61,12 @@ body {
     background-position: center;
     background-repeat: no-repeat;
 
+}
+
+.dark #hero {
+    background-image: 
+        radial-gradient(circle at 0% 0%, var(--blue-dark), var(--blue-medium), transparent 35%),
+        radial-gradient(circle at 100% 100%, var(--blue-dark), var(--blue-medium), transparent 35%);
 }
 
 .hero_content {
@@ -349,16 +354,24 @@ body {
     justify-content: center;
     align-items: center;
 
-    background-color: var(--bg);
+    background-color: #FFFFFF;
     border: 1px solid var(--border);
     border-radius: 50%;
+
+
+    transition: transform 0.3s, background-color 0.3s, box-shadow 0.3s;
+}
+
+.function_img:hover {
+    transform: translateY(-8px) scale(1.05);
+    background-color: var(--blue-light);
+    box-shadow: 0 8px 20px rgba(56, 73, 89, 0.15);
 }
 
 .function_img img {
     width: 45%;
     height: 45%;
 }
-
 
 .function_text {
     display: flex;
@@ -389,18 +402,6 @@ body {
     width: 100px;
     height: 10px;
     background-color: var(--border);
-}
-
-.function_img {
-    transition: transform 0.3s,
-                background-color 0.3s,
-                box-shadow 0.3s;
-}
-
-.function_img:hover {
-    transform: translateY(-8px) scale(1.05);
-    background-color: var(--blue-light);
-    box-shadow: 0 8px 20px rgba(56, 73, 89, 0.15);
 }
 
 #contact {
@@ -699,7 +700,6 @@ body {
     
     /* aboutUs 섹션 */
     .aboutUs_content {
-        text-align: center;
         gap: 40px;
     }
     .aboutUs_text h2 {
@@ -814,6 +814,7 @@ body {
         padding: 60px 24px;
     }
     .aboutUs_content {
+        text-align: center;
         flex-direction: column;
         gap: 32px;
     }
@@ -823,7 +824,7 @@ body {
     .aboutUs_text {
         font-size: 16px;
     }
-    .abouUst_img {
+    .abouUs_img {
         width: 100%;
     }
     .aboutUs_values {
