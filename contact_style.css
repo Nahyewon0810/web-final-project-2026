@@ -204,7 +204,7 @@
     margin-left: 8px;
 }
 
-.combo_btn[aria-expanded="true"]::after {
+.combo.open .combo_btn::after {
     content: "▴";
 }
 
@@ -226,7 +226,7 @@
 }
 
 /* 콤보박스 열림 상태 */
-.combo_list.open {
+.combo.open .combo_list {
     display: block;
 }
 
