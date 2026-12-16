@@ -102,6 +102,29 @@ requiredInputs.forEach(function(input) {
 });
 
 
+/* 성공 모달 열기 */
+function openModal() {
+    successModal.hidden = false;
+    modalConfirm.focus();
+}
+
+
+/* 성공 모달 닫기 */
+function closeModal() {
+    successModal.hidden = true;
+
+    requiredInputs.forEach(function(input) {
+        input.value = '';
+    });
+
+    organizationInput.value = '';
+
+    comboBtn.textContent = '문의 유형을 선택해 주세요.';
+    closeCombo();
+
+    submitBtn.focus();
+}
+
 
 /* 모달 닫기 및 확인 버튼 */
 modalClose.addEventListener('click', closeModal);
