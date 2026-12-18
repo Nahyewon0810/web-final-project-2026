@@ -1,0 +1,261 @@
+<!DOCTYPE html>
+<html lang="ko">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta name="description" content="we're의 소개 메인페이지">
+    <title>we're</title>
+    <link rel="stylesheet" crossorigin href="https://cdn.jsdelivr.net/gh/orioncactus/pretendard@v1.3.9/dist/web/static/pretendard.min.css" />
+    <link rel="stylesheet" href="common.css">
+    <link rel="stylesheet" href="main_style.css">
+</head>
+<body>
+    <header>
+        <h1>
+            <a href="#">we're</a>
+        </h1>
+        <nav>
+            <ul class="menu">
+                <li><a href="#aboutUs">기업소개</a></li>
+                <li><a href="#ourSolution">IAM</a></li>
+                <li><a href="contact.html">Contact</a></li>
+            </ul>
+        </nav>
+        <button class="btn" id="dark_btn">다크모드</button>
+        <button id="hamburger">☰</button>
+    </header>
+    <main>
+        <section id="hero"> <!-- 히어로 페이지 -->
+            <div class="hero_content">
+                <p class="section_label">TECHNOLOGY FOR BETTER EDUCATION</p>
+                <h2>기술로 연결하고, <br>교육으로 성장하다.</h2>
+                <p class="hero_desc">우리는 기술로 교육의 새로운 가능성을 만들어갑니다.</p>
+            </div>
+
+            <a href="#aboutUs" class="scroll-down">↓</a>
+        </section>
+
+        <section id="aboutUs">
+            <div class="aboutUs_content">
+                <div class="aboutUs_text">
+                    <p class="section_label">ABOUT US</p>
+                    <h2>좋은 수업을 향한 고민에서 시작했습니다.</h2>
+                    <p >더 나은 교사가 되기 위해 끊임없이 고민하는 예비교사들.</p>
+                    <p>we're는 AI 기술을 통해 예비교사가 자신의 수업을 돌아보고, <br>동료와 함께 성장할 수 있는 교육 환경을 만들어갑니다.</p>
+                </div>
+
+                <div id="aboutUs_img_container">
+                    <img  id="aboutUs_img" src="img/aboutUs_img.jpg" alt="강의하는 모습">
+                </div>
+            </div>
+
+            <ul class="aboutUs_values">
+                <li>
+                    <h3>Innovation</h3>
+                    <p>기술을 통한 혁신</p>
+                </li>
+                <li>
+                    <h3>Connection</h3>
+                    <p>사람과 사람의 연결</p>
+                </li>
+                <li>
+                    <h3>Growth</h3>
+                    <p>지속적인 교육적 성장</p>
+                </li>
+            </ul>
+        </section>
+
+        <section id="ourSolution">
+            <div class="ourSolution_text">
+                <p class="section_label">OUR SOLUTION</p>
+                <h2>더 나은 수업을 위한 새로운 시작, IAM</h2>
+                <p class="ourSolution_desc">수업을 돌아보고, 개선점을 발견하고, 동료와 함께 성장하는<br>AI 기반 수업실연 분석 및 동료 매칭 시스템</p>
+            </div>
+            
+            <div class="laptop">
+                <!-- 노트북 화면 -->
+                <div class="laptop_screen">
+                    <div class="dashboard">
+
+                        <!-- 사이드바 -->
+                        <aside class="sidebar">
+                            <h2>IAM</h2>
+                            <ul class="sidebar_menu">
+                                <li>대시보드</li>
+                                <li>수업 분석</li>
+                                <li>AI 피드백</li>
+                                <li>동료 매칭</li>
+                            </ul>
+                        </aside>
+
+                        <!-- 메인 콘텐츠 -->
+                        <div class="dashboard_content">
+                            <h2>수업실연 분석 결과</h2>
+                            <div class="analysis_container">
+                                <!-- 영상 재생 영역 -->
+                                <div class="video_card">
+                                    <div class="video">
+                                        <span class="play_button">▶</span>
+                                    </div>
+                                </div>
+                                <!-- 수업행동 분석 그래프 -->
+                                <div class="chart_card">
+                                    <p>수업행동 분석</p>
+                                    <div class="chart">
+                                        <div class="bar" id="bar1"></div>
+                                        <div class="bar" id="bar2"></div>
+                                        <div class="bar" id="bar3"></div>
+                                        <div class="bar" id="bar4"></div>
+                                        <div class="bar" id="bar5"></div>
+                                    </div>
+                                </div>
+                            </div>
+
+                            <!-- AI 맞춤형 피드백 -->
+                            <div class="feedback_card">
+                                <h3>AI 맞춤형 피드백</h3>
+                                <div class="line" id="line1"></div>
+                                <div class="line" id="line2"></div>
+                                <div class="line" id="line3"></div>
+                                <div class="line" id="line4"></div>
+                            </div>
+
+                        </div>
+                    </div>
+                </div>
+
+                <!-- 노트북 하단 받침대 -->
+                <div class="laptop_bottom">
+                    <div class="laptop_hinge"></div>
+                </div>
+            </div>
+        </section>
+
+        <section id="features">
+            <div class="features_text">
+                <p class="section_label">FEATURES</p>
+                <h2>더 나은 수업을 만드는 네 가지 경험</h2>
+            </div>
+
+            <div class="card_wrapper">
+                <div class="card_container"> <!-- 카드 4개 -->
+                    <article class="card">
+                        <div class="card_img">
+                            <img src="img/feature1.jpg" alt="수업행동 분석">
+                        </div>
+                        <div class="card_body">
+                            <h3>수업행동 분석</h3>
+                            <p>수업실연 영상을 분석하여 자신의 수업행동을 데이터로 확인합니다.</p>
+                        </div>
+                    </article>
+                    <article class="card">
+                        <div class="card_img">
+                            <img src="img/feature2.jpg" alt="AI 맞춤형 피드백">
+                        </div>
+                        <div class="card_body">
+                            <h3>AI 맞춤형 피드백</h3>
+                            <p>수업의 강점과 개선 방향을 제안합니다.</p>
+                        </div>
+                    </article>
+                    <article class="card">
+                        <div class="card_img">
+                            <img src="img/feature3.jpg" alt="우수 사례 추천">
+                        </div>
+                        <div class="card_body">
+                            <h3>우수 사례 추천</h3>
+                            <p>약점을 보완할 수 있는 우수 수업 영상을 추천합니다.</p>
+                        </div>
+                    </article>
+                    <article class="card">
+                        <div class="card_img">
+                            <img src="img/feature4.jpg" alt="동료 매칭">
+                        </div>
+                        <div class="card_body">
+                            <h3>동료 매칭</h3>
+                            <p>동료 예비교사와 매칭되어 수업실연을 연습합니다.</p>
+                        </div>
+                    </article>
+                </div>
+            </div>
+        </section>
+
+        <section id="howItWorks">
+            <div class="howItWorks_text">
+                <p class="section_label">HOW IT WORKS</p>
+                <h2>수업의 변화는 이렇게 시작됩니다.</h2>
+            <p class="section_desc">수업의 기록부터 개선까지, IAM과 함께 성장하는 네 단계</p>
+            </div>
+            
+            <ol class="function_list">
+                <li class="function">
+                    <div class="function_img">
+                        <img src="img/upload_img.svg" alt="자료 업로드">
+                    </div>
+                    
+                    <div class="function_text">
+                        <span class="step">step 01</span>
+                        <h3>자료 업로드</h3>
+                        <p>수업실연 영상을 업로드합니다.</p>
+                    </div>
+                </li>
+
+                <li class="function">
+                    <div class="function_img">
+                        <img src="img/analysis.svg" alt="AI 분석">
+                    </div>
+                    
+                    <div class="function_text">
+                        <span class="step">step 02</span>
+                        <h3>AI 분석</h3>
+                        <p>AI가 수업행동과 수업 내용을 분석합니다.</p>
+                    </div>
+                </li>
+
+                <li class="function">
+                    <div class="function_img">
+                        <img src="img/feedback.svg" alt="피드백 확인">
+                    </div>
+
+                    <div class="function_text">
+                        <span class="step">step 03</span>
+                        <h3>피드백 확인</h3>
+                        <p>수업의 강점과 개선 방향을 확인합니다.</p>
+                    </div>
+                </li>
+
+                <li class="function">
+                    <div class="function_img">
+                        <img src="img/improvement.svg" alt="수업 개선">
+                    </div>
+
+                    <div class="function_text">
+                        <span class="step">STEP 04</span>
+                        <h3>수업 개선</h3>
+                        <p>분석 결과를 바탕으로 더 나은 수업을 설계합니다.</p>
+                    </div>
+                </li>
+            </ol>
+        </section>
+        <section id="contact">
+            <p class="section_label">contact</p>
+            <h2>함께 만들어가는 더 나은 교육의 미래</h2>
+            <p class="contact_desc">서비스 이용부터 교육기관 도입, 새로운 협업까지.<br>we're는 언제나 새로운 가능성을 기다립니다.</p>
+
+            <a href="contact.html" class="contact_btn">문의하기</a>
+        </section>
+    </main>
+    <footer>
+        <ul>
+            <li>이용 약관</li>
+            <li>개인 정보 처리 방침</li>
+        </ul>
+        <p>Copyright © 2026 we're. All rights reserved.</p>
+    </footer>
+
+
+    <script src="https://cdn.jsdelivr.net/npm/gsap@3.13.0/dist/gsap.min.js"></script>
+    <script src="https://cdn.jsdelivr.net/npm/gsap@3.13.0/dist/ScrollTrigger.min.js"></script>
+    <script src="common.js"></script>
+    <script src="main.js"></script>
+</body>
+</html>

@@ -1,0 +1,491 @@
+/* 색상 변수 */
+:root {
+    --contact_btn_bg: #384959;
+    --contact_btn_text: #FFFFFF;
+    --error-color: #DC2626;
+}
+
+/* 다크모드 색상 변수 */
+.dark {
+    --contact_btn_bg: #88BDF2;
+    --contact_btn_text: #1C2630;
+    --error-color: #FCA5A5;
+}
+
+
+/* 문의하기 섹션 */
+#contact {
+    background-color: var(--bg-secondary);
+    padding: 80px 24px;
+}
+
+/* 문의하기 제목 */
+.contact_title {
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    gap: 24px;
+
+    margin-bottom: 60px;
+    text-align: center;
+    word-break: keep-all;
+}
+
+.section_label {
+    font-size: 15px;
+    font-weight: 600;
+    color: var(--text-secondary);
+    letter-spacing: 3px;
+}
+
+.contact_title h2 {
+    font-size: 44px;
+    font-weight: 700;
+    color: var(--text);
+}
+
+.contact_title p:not(.section_label) {
+    font-size: 17px;
+    color: var(--text-secondary);
+}
+
+
+/* 문의 안내와 입력 폼 배치 */
+.contact_container {
+    max-width: 1200px;
+    margin: 0 auto;
+
+    display: grid;
+    grid-template-columns: 1fr 1.2fr;
+    align-items: start;
+    gap: 80px;
+}
+
+
+/* 문의 안내 영역 */
+.contact_info {
+    display: flex;
+    flex-direction: column;
+    gap: 24px;
+
+    padding-top: 24px;
+    min-width: 0;
+    word-break: keep-all;
+}
+
+.contact_info h3 {
+    font-size: 32px;
+    font-weight: 700;
+    color: var(--text);
+}
+
+.contact_desc {
+    font-size: 17px;
+    line-height: 1.7;
+    color: var(--text-secondary);
+}
+
+
+/* 문의 유형 안내 */
+.contact_list {
+    display: flex;
+    flex-direction: column;
+}
+
+.contact_list li {
+    padding: 24px 0;
+    border-top: 1px solid var(--border);
+}
+
+.contact_list li:last-child {
+    border-bottom: 1px solid var(--border);
+}
+
+.contact_list h4 {
+    font-size: 20px;
+    font-weight: 600;
+    color: var(--text);
+    margin-bottom: 8px;
+}
+
+.contact_list p {
+    font-size: 16px;
+    color: var(--text-secondary);
+}
+
+
+/* 문의 입력 폼 */
+#contact_form {
+    display: flex;
+    flex-direction: column;
+    gap: 24px;
+
+    min-width: 0;
+    padding: 40px;
+    background-color: var(--bg);
+    border: 1px solid var(--border);
+    border-radius: 16px;
+}
+
+#contact_form h3 {
+    font-size: 28px;
+    font-weight: 700;
+    color: var(--text);
+}
+
+
+/* 입력 항목 */
+.form_item {
+    display: flex;
+    flex-direction: column;
+    gap: 8px;
+}
+
+.form_item label {
+    font-size: 16px;
+    font-weight: 600;
+    color: var(--text);
+}
+
+.form_item input:not([type="hidden"]),
+.form_item textarea,
+.combo_btn {
+    width: 100%;
+    padding: 14px 16px;
+
+    background-color: var(--bg);
+    color: var(--text);
+    border: 1px solid var(--border);
+    border-radius: 8px;
+
+    font: inherit;
+    font-size: 16px;
+}
+
+/* 입력창 안내 문구 */
+.form_item input::placeholder,
+.form_item textarea::placeholder {
+    color: var(--text-secondary);
+    opacity: 0.7;
+}
+
+/* 입력창 선택 상태 */
+.form_item input:focus,
+.form_item textarea:focus,
+.combo_btn:focus-visible {
+    outline: 2px solid var(--text-secondary);
+    outline-offset: 1px;
+}
+
+.form_item textarea {
+    min-height: 150px;
+    resize: vertical;
+}
+
+
+/* 문의 유형 콤보박스 */
+.combo {
+    position: relative;
+    width: 100%;
+}
+
+/* 콤보박스 버튼 */
+.combo_btn {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+
+    text-align: left;
+    cursor: pointer;
+}
+
+.combo_btn::after {
+    content: "▾";
+    margin-left: 8px;
+}
+
+.combo.open .combo_btn::after {
+    content: "▴";
+}
+
+/* 콤보박스 목록 */
+.combo_list {
+    display: none;
+
+    position: absolute;
+    top: calc(100% + 8px);
+    left: 0;
+    width: 100%;
+
+    background-color: var(--bg);
+    border: 1px solid var(--border);
+    border-radius: 8px;
+
+    overflow: hidden;
+    z-index: 10;
+}
+
+/* 콤보박스 열림 상태 */
+.combo.open .combo_list {
+    display: block;
+}
+
+/* 콤보박스 항목 */
+.combo_list li button {
+    display: block;
+    width: 100%;
+    padding: 14px 16px;
+
+    text-align: left;
+    cursor: pointer;
+}
+
+.combo_list li button:hover,
+.combo_list li button:focus-visible {
+    background-color: var(--btn_bg);
+}
+
+
+/* 입력 오류 메시지 */
+.error_msg {
+    display: none;
+    font-size: 14px;
+    color: var(--error-color);
+}
+
+/* 입력 오류 상태 */
+.form_item.error input,
+.form_item.error textarea,
+.form_item.error .combo_btn {
+    border-color: var(--error-color);
+}
+
+.form_item.error .error_msg {
+    display: block;
+}
+
+
+/* 필수 입력 안내 */
+.form_notice {
+    font-size: 14px;
+    color: var(--text-secondary);
+}
+
+
+/* 문의하기 버튼 */
+#submit_btn {
+    width: 100%;
+    padding: 16px 24px;
+
+    background-color: var(--contact_btn_bg);
+    color: var(--contact_btn_text);
+
+    font-size: 16px;
+    font-weight: 600;
+
+    transition: transform 0.3s, box-shadow 0.3s;
+}
+
+#submit_btn:hover {
+    transform: translateY(-4px);
+    box-shadow: 0 8px 20px rgba(56, 73, 89, 0.2);
+}
+
+#submit_btn:active {
+    transform: scale(0.98);
+}
+
+
+/* 문의 성공 모달 */
+.modal {
+    position: fixed;
+    top: 0;
+    left: 0;
+    width: 100%;
+    height: 100%;
+
+    display: flex;
+    justify-content: center;
+    align-items: center;
+
+    padding: 24px;
+    background-color: rgba(0, 0, 0, 0.5);
+    z-index: 200;
+}
+
+/* 모달 숨김 상태 */
+.modal[hidden] {
+    display: none;
+}
+
+
+/* 모달 내부 */
+.modal_content {
+    position: relative;
+
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    gap: 20px;
+
+    width: 440px;
+    max-width: 100%;
+    max-height: 100%;
+    overflow-y: auto;
+    padding: 40px 32px;
+
+    background-color: var(--bg);
+    border-radius: 16px;
+
+    text-align: center;
+    word-break: keep-all;
+}
+
+.modal_content h2 {
+    font-size: 26px;
+    font-weight: 700;
+    color: var(--text);
+}
+
+
+
+/* 모달 성공 아이콘 */
+.modal_icon {
+    width: 72px;
+    height: 72px;
+
+    display: flex;
+    justify-content: center;
+    align-items: center;
+
+    background-color: var(--btn_bg);
+    border-radius: 50%;
+
+    font-size: 32px;
+    font-weight: 700;
+    color: var(--text);
+}
+
+
+/* 모달 닫기 버튼 */
+#modal_close {
+    position: absolute;
+    top: 16px;
+    right: 20px;
+
+    font-size: 28px;
+    color: var(--text-secondary);
+    cursor: pointer;
+}
+
+
+/* 모달 확인 버튼 */
+#modal_confirm {
+    width: 100%;
+    background-color: var(--contact_btn_bg);
+    color: var(--contact_btn_text);
+    font-weight: 600;
+}
+
+
+/* 태블릿 */
+@media (max-width: 1439px) {
+    #contact {
+        padding: 80px 32px;
+    }
+
+    .contact_title h2 {
+        font-size: 36px;
+    }
+
+    .contact_container {
+        gap: 40px;
+    }
+
+    .contact_info h3 {
+        font-size: 28px;
+    }
+
+    #contact_form {
+        padding: 32px;
+    }
+
+    #contact_form h3 {
+        font-size: 24px;
+    }
+}
+
+
+/* 모바일 */
+@media (max-width: 767px) {
+    #contact {
+        padding: 60px 24px;
+    }
+
+    .contact_title {
+        gap: 16px;
+        margin-bottom: 40px;
+    }
+
+    .section_label {
+        font-size: 12px;
+        letter-spacing: 1px;
+    }
+
+    .contact_title h2 {
+        font-size: 28px;
+    }
+
+    .contact_title p:not(.section_label) {
+        font-size: 16px;
+    }
+
+    .contact_container {
+        grid-template-columns: 1fr;
+        gap: 32px;
+    }
+
+    .contact_info {
+        padding-top: 0;
+        gap: 20px;
+    }
+
+    .contact_info h3 {
+        font-size: 24px;
+    }
+
+    .contact_desc {
+        font-size: 16px;
+    }
+
+    .contact_list li {
+        padding: 20px 0;
+    }
+
+    .contact_list h4 {
+        font-size: 18px;
+    }
+
+    #contact_form {
+        padding: 24px;
+        gap: 20px;
+    }
+
+    #contact_form h3 {
+        font-size: 22px;
+    }
+
+    .modal_content {
+        padding: 32px 24px;
+    }
+
+    .modal_content h2 {
+        font-size: 22px;
+    }
+
+    .modal_icon {
+        width: 56px;
+        height: 56px;
+        font-size: 26px;
+    }
+}
